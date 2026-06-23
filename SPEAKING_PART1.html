@@ -1,0 +1,901 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ms Lê Hằng English - IELTS Speaking Part 1 Materials FULL</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@500;700&family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-color: #f7f9fa;
+            --text-color: #4a5568;
+            --header-bg: linear-gradient(135deg, #ffdee9 0%, #b5fffc 100%);
+            
+            /* Pastel Palette for Tabs */
+            --tab-like-bg: #fff0f5;
+            --tab-like-active: #ffb6c1;
+            --tab-prefer-bg: #e6f2ff;
+            --tab-prefer-active: #adcbe3;
+            --tab-often-bg: #e8f5e9;
+            --tab-often-active: #a5d6a7;
+            --tab-important-bg: #fff3e0;
+            --tab-important-active: #ffcc80;
+            --tab-popular-bg: #f3e5f5;
+            --tab-popular-active: #ce93d8;
+            --tab-changed-bg: #e0f7fa;
+            --tab-changed-active: #80deea;
+            
+            --high-score-color: #d81b60;
+        }
+
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: 'Quicksand', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+            padding-bottom: 50px;
+        }
+        header {
+            background: var(--header-bg);
+            padding: 40px 20px;
+            text-align: center;
+            border-bottom-left-radius: 30px;
+            border-bottom-right-radius: 30px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            margin-bottom: 30px;
+        }
+        header h1 {
+            font-family: 'Comfortaa', cursive;
+            color: #4a4a4a;
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+        header p { font-size: 1.2rem; color: #6a6a6a; font-weight: 600; }
+        .container { max-width: 1100px; margin: 0 auto; padding: 0 20px; }
+
+        /* Navigation Tabs */
+        .tab-navigation {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-bottom: 25px;
+            justify-content: center;
+            position: sticky;
+            top: 0;
+            background: var(--bg-color);
+            padding: 10px 0;
+            z-index: 100;
+        }
+        .tab-btn {
+            border: none;
+            padding: 12px 22px;
+            border-radius: 20px;
+            cursor: pointer;
+            font-family: 'Quicksand', sans-serif;
+            font-weight: 700;
+            font-size: 0.9rem;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.02);
+        }
+
+        /* Tab colors */
+        .tab-btn[data-tab="like"] { background-color: var(--tab-like-bg); color: #c74d6e; }
+        .tab-btn[data-tab="like"].active { background-color: var(--tab-like-active); color: #fff; }
+        .tab-btn[data-tab="prefer"] { background-color: var(--tab-prefer-bg); color: #3b6998; }
+        .tab-btn[data-tab="prefer"].active { background-color: var(--tab-prefer-active); color: #fff; }
+        .tab-btn[data-tab="often"] { background-color: var(--tab-often-bg); color: #3b7a57; }
+        .tab-btn[data-tab="often"].active { background-color: var(--tab-often-active); color: #fff; }
+        .tab-btn[data-tab="important"] { background-color: var(--tab-important-bg); color: #b05d00; }
+        .tab-btn[data-tab="important"].active { background-color: var(--tab-important-active); color: #fff; }
+        .tab-btn[data-tab="popular"] { background-color: var(--tab-popular-bg); color: #7b1fa2; }
+        .tab-btn[data-tab="popular"].active { background-color: var(--tab-popular-active); color: #fff; }
+        .tab-btn[data-tab="changed"] { background-color: var(--tab-changed-bg); color: #00796b; }
+        .tab-btn[data-tab="changed"].active { background-color: var(--tab-changed-active); color: #fff; }
+
+        .tab-btn:hover { transform: translateY(-2px); box-shadow: 0 6px 12px rgba(0,0,0,0.08); }
+
+        .tab-content { display: none; animation: fadeIn 0.4s ease-in-out forwards; }
+        .tab-content.active { display: block; }
+        @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+
+        /* Structure Box */
+        .structure-box {
+            background-color: #fff;
+            border-left: 6px solid #b5fffc;
+            padding: 20px;
+            border-radius: 15px;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.02);
+        }
+        .structure-flow { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin-top: 10px; font-weight: 700; }
+        .flow-step { background: #f1f3f5; padding: 6px 12px; border-radius: 8px; font-size: 0.9rem; }
+
+        /* Q&A Cards */
+        .qa-card {
+            background: #fff;
+            border-radius: 20px;
+            padding: 25px;
+            margin-bottom: 25px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.02);
+            border: 1px solid rgba(0,0,0,0.03);
+        }
+        .question-box {
+            background-color: #f8f9fa;
+            padding: 12px 20px;
+            border-radius: 12px;
+            font-weight: 700;
+            font-size: 1.05rem;
+            margin-bottom: 15px;
+            border-left: 4px solid #4a5568;
+        }
+        
+        .like-theme .question-box { border-left-color: var(--tab-like-active); }
+        .prefer-theme .question-box { border-left-color: var(--tab-prefer-active); }
+        .often-theme .question-box { border-left-color: var(--tab-often-active); }
+        .important-theme .question-box { border-left-color: var(--tab-important-active); }
+        .popular-theme .question-box { border-left-color: var(--tab-popular-active); }
+        .changed-theme .question-box { border-left-color: var(--tab-changed-active); }
+
+        .hint-container { margin-left: 10px; margin-bottom: 15px; }
+        .hint-line { display: flex; align-items: flex-start; margin-bottom: 6px; font-size: 0.95rem; }
+        .hint-arrow { color: #888; margin-right: 10px; font-weight: bold; }
+        
+        .sample-answer {
+            background: #fdfbf7;
+            padding: 15px 20px;
+            border-radius: 12px;
+            border-left: 3px dashed #adcbe3;
+            font-style: italic;
+            color: #333;
+            margin-top: 10px;
+        }
+
+        /* Popups */
+        .vocab-popup {
+            position: relative;
+            background-color: #fff2f5;
+            color: var(--high-score-color);
+            border-bottom: 2px dashed var(--high-score-color);
+            padding: 0 4px;
+            cursor: help;
+            font-style: normal;
+            font-weight: 700;
+            border-radius: 4px;
+        }
+        .vocab-popup::after {
+            content: attr(data-tooltip);
+            position: absolute;
+            bottom: 130%;
+            left: 50%;
+            transform: translateX(-50%) translateY(5px);
+            background: #333;
+            color: #fff;
+            padding: 6px 12px;
+            border-radius: 6px;
+            font-size: 0.8rem;
+            font-style: normal;
+            font-weight: 500;
+            white-space: nowrap;
+            opacity: 0;
+            pointer-events: none;
+            transition: all 0.2s ease;
+            z-index: 10;
+        }
+        .vocab-popup:hover::after { opacity: 1; transform: translateX(-50%) translateY(0); }
+        .note-box { background-color: #f0f4f8; padding: 12px; border-radius: 8px; font-size: 0.9rem; }
+        .option-title { font-weight: 700; font-size: 0.9rem; margin-top: 8px; color: #555; text-transform: uppercase; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Ms Lê Hằng English</h1>
+        <p>📚 Trọn Bộ Tài Liệu IELTS Speaking Part 1 - Tương Tác Đầy Đủ Câu Hỏi 📚</p>
+    </header>
+
+    <div class="container">
+        
+        <div class="tab-navigation">
+            <button class="tab-btn active" data-tab="like">LIKE & DISLIKE</button>
+            <button class="tab-btn" data-tab="prefer">PREFER</button>
+            <button class="tab-btn" data-tab="often">HOW OFTEN</button>
+            <button class="tab-btn" data-tab="important">IMPORTANT</button>
+            <button class="tab-btn" data-tab="popular">POPULAR</button>
+            <button class="tab-btn" data-tab="changed">HOW STH CHANGED</button>
+        </div>
+
+        <div id="like" class="tab-content active like-theme">
+            <div class="structure-box">
+                <h3>💡 Cấu Trúc Trả Lời</h3>
+                <div class="structure-flow">
+                    <span class="flow-step">Direct Answer (Paraphrase)</span> ➜ 
+                    <span class="flow-step">Why? (1 lý do đơn giản)</span> ➜ 
+                    <span class="flow-step">Detail / Example (Ví dụ quen thuộc)</span>
+                </div>
+            </div>
+
+            <div class="qa-card">
+                <div class="question-box">1. Do you wear jeans?</div>
+                <div class="hint-container">
+                    <div class="option-title" style="color: green;">Hướng YES</div>
+                    <div class="hint-line"><span class="hint-arrow">➔</span> wear jeans quite often/ from time to time</div>
+                    <div class="hint-line"><span class="hint-arrow">➔</span> comfortable and easy to move around</div>
+                    <div class="hint-line"><span class="hint-arrow">➔</span> hang out with friends / go shopping</div>
+                    <div class="option-title" style="color: red;">Hướng NO</div>
+                    <div class="hint-line"><span class="hint-arrow">➔</span> not my first choice</div>
+                    <div class="hint-line"><span class="hint-arrow">➔</span> prefer dresses or skirts / look more feminine</div>
+                </div>
+                <div class="sample-answer">"To be honest, I wear jeans <span class="vocab-popup" data-tooltip="Thỉnh thoảng">from time to time</span> because they are comfortable and easy to move around in. I often put them on when hanging out with friends."</div>
+            </div>
+
+            <div class="qa-card">
+                <div class="question-box">2. Do you like shopping?</div>
+                <div class="hint-container">
+                    <div class="hint-line"><span class="hint-arrow">➔</span> enjoy shopping</div>
+                    <div class="hint-line"><span class="hint-arrow">➔</span> helps me relax after studying</div>
+                    <div class="hint-line"><span class="hint-arrow">➔</span> buy clothes / hang out with friends</div>
+                </div>
+                <div class="sample-answer">"Yes, I really enjoy shopping because it <span class="vocab-popup" data-tooltip="Giúp tôi thư giãn đầu óc">helps me relax</span> after stressful hours at school. It's also a great chance to hang out with friends."</div>
+            </div>
+
+            <div class="qa-card">
+                <div class="question-box">3. Cars: What types of cars do you like?</div>
+                <div class="hint-container">
+                    <div class="option-title">Option 1: Practical Cars</div>
+                    <div class="hint-line"><span class="hint-arrow">➔</span> like practical cars / affordable and fuel-efficient / suitable for daily commuting</div>
+                    <div class="option-title">Option 2: Sports Cars</div>
+                    <div class="hint-line"><span class="hint-arrow">➔</span> like sports cars / stylish and powerful / exciting driving experience</div>
+                </div>
+                <div class="sample-answer">"I prefer practical cars that are <span class="vocab-popup" data-tooltip="Giá cả phải chăng và tiết kiệm nhiên liệu">affordable and fuel-efficient</span>, making them perfectly suitable for daily commuting."</div>
+            </div>
+
+            <div class="qa-card">
+                <div class="question-box">4. Mirrors: Do you like looking at yourself in the mirror? How often?</div>
+                <div class="hint-container">
+                    <div class="option-title">Hướng YES</div>
+                    <div class="hint-line"><span class="hint-arrow">➔</span> look in the mirror several times a day / check my appearance before going out / make sure hair and clothes look neat</div>
+                    <div class="option-title">Hướng NO</div>
+                    <div class="hint-line"><span class="hint-arrow">➔</span> don't look in the mirror very often / appearance isn't my main concern</div>
+                </div>
+                <div class="sample-answer">"Of course, I enjoy looking at myself in the mirror to <span class="vocab-popup" data-tooltip="Kiểm tra diện mạo">check my appearance</span>, especially before going out to make sure my clothes look neat."</div>
+            </div>
+
+            <div class="qa-card">
+                <div class="question-box">5. Public gardens and parks: Did you like going to parks as a child?</div>
+                <div class="hint-container">
+                    <div class="hint-line"><span class="hint-arrow">➔</span> enjoyed going to parks as a child / lots of space to play / ride a bike / play with friends</div>
+                </div>
+                <div class="sample-answer">"Yes, I thoroughly enjoyed going to parks as a kid because there was <span class="vocab-popup" data-tooltip="Nhiều không gian để chơi đùa">lots of space to play</span>, ride a bike, and play games with my childhood friends."</div>
+            </div>
+
+            <div class="qa-card">
+                <div class="question-box">6. Public gardens and parks: Do you still like going to parks now?</div>
+                <div class="hint-container">
+                    <div class="hint-line"><span class="hint-arrow">➔</span> still enjoy visiting parks / relax and get fresh air / take a walk after school</div>
+                </div>
+                <div class="sample-answer">"Definitely, I still enjoy visiting parks nowadays to <span class="vocab-popup" data-tooltip="Thư giãn và hít thở không khí trong lành">relax and get fresh air</span> after finishing my classes."</div>
+            </div>
+
+            <div class="qa-card">
+                <div class="question-box">7. Public gardens and parks: What do you like to do when visiting a park?</div>
+                <div class="hint-container">
+                    <div class="hint-line"><span class="hint-arrow">➔</span> enjoy walking around / relax and unwind / chat with friends / take photos</div>
+                </div>
+                <div class="sample-answer">"Most of the time, I enjoy walking around to <span class="vocab-popup" data-tooltip="Thư giãn và giải tỏa căng thẳng">relax and unwind</span>, or simply chat with my friends while taking some nice photos."</div>
+            </div>
+
+            <div class="qa-card">
+                <div class="question-box">8. Tidiness: Do you like to keep things tidy?</div>
+                <div class="hint-container">
+                    <div class="hint-line"><span class="hint-arrow">➔</span> like keeping things tidy / stay organized / find things more easily</div>
+                </div>
+                <div class="sample-answer">"Yes, I always try to keep my room tidy because it helps me <span class="vocab-popup" data-tooltip="Giữ mọi thứ ngăn nắp">stay organized</span> and find my school supplies much more easily."</div>
+            </div>
+
+            <div class="qa-card">
+                <div class="question-box">9. Teachers: Do you like your primary school teachers more than your high school teachers?</div>
+                <div class="hint-container">
+                    <div class="option-title">Primary School</div>
+                    <div class="hint-line"><span class="hint-arrow">➔</span> prefer primary teachers / more caring and patient / helped me a lot as a child</div>
+                    <div class="option-title">High School</div>
+                    <div class="hint-line"><span class="hint-arrow">➔</span> prefer high school teachers / more experienced / teach useful academic knowledge</div>
+                </div>
+                <div class="sample-answer">"I lean towards my primary school teachers because they were incredibly <span class="vocab-popup" data-tooltip="Chu đáo và kiên nhẫn">caring and patient</span> with me when I was just a little kid."</div>
+            </div>
+
+            <div class="qa-card">
+                <div class="question-box">10. Clothing: What kind of clothes do you like to wear?</div>
+                <div class="hint-container">
+                    <div class="hint-line"><span class="hint-arrow">➔</span> prefer casual clothes / comfortable and practical / T-shirts and jeans</div>
+                </div>
+                <div class="sample-answer">"I usually prefer <span class="vocab-popup" data-tooltip="Quần áo bình thường, năng động">casual clothes</span> such as T-shirts and jeans because they are highly comfortable and practical for daily wear."</div>
+            </div>
+
+            <div class="qa-card">
+                <div class="question-box">11. Clothing: What color clothes do you like?</div>
+                <div class="hint-container">
+                    <div class="hint-line"><span class="hint-arrow">➔</span> prefer black and white clothes / easy to mix and match / suitable for most occasions</div>
+                </div>
+                <div class="sample-answer">"I'm a big fan of monochromatic tones like black and white since they are so <span class="vocab-popup" data-tooltip="Dễ phối đồ">easy to mix and match</span>."</div>
+            </div>
+
+            <div class="qa-card">
+                <div class="question-box">12. Clothing: Do you like wearing T-shirts?</div>
+                <div class="hint-container">
+                    <div class="hint-line"><span class="hint-arrow">➔</span> wear T-shirts very often / comfortable and convenient / suitable for hot weather</div>
+                </div>
+                <div class="sample-answer">"Absolutely, I wear T-shirts almost every day because they are convenient and <span class="vocab-popup" data-tooltip="Thích hợp cho thời tiết nóng bức">suitable for the hot weather</span> here."</div>
+            </div>
+
+            <div class="qa-card">
+                <div class="question-box">13. Films/cinemas: What films do you like?</div>
+                <div class="hint-container">
+                    <div class="option-title">Action</div>
+                    <div class="hint-line"><span class="hint-arrow">➔</span> enjoy action movies / exciting and entertaining / thrilling scenes</div>
+                    <div class="option-title">Comedy</div>
+                    <div class="hint-line"><span class="hint-arrow">➔</span> enjoy comedy films / funny and relaxing / watch with friends</div>
+                </div>
+                <div class="sample-answer">"I really enjoy action movies because they are incredibly <span class="vocab-popup" data-tooltip="Gây cấn và mang tính giải trí">exciting and entertaining</span> with lots of thrilling scenes."</div>
+            </div>
+
+            <div class="qa-card">
+                <div class="question-box">14. Outer space and stars: Do you like science fiction movies? Why?</div>
+                <div class="hint-container">
+                    <div class="hint-line"><span class="hint-arrow">➔</span> enjoy science fiction films / imaginative storylines / future technology and space exploration</div>
+                </div>
+                <div class="sample-answer">"Yes, I do. Science fiction films always fascinate me with their <span class="vocab-popup" data-tooltip="Cốt truyện đầy tính tưởng tượng">imaginative storylines</span> about future technology and deep space exploration."</div>
+            </div>
+
+            <div class="qa-card">
+                <div class="question-box">15. Art: Do you like art?</div>
+                <div class="hint-container">
+                    <div class="hint-line"><span class="hint-arrow">➔</span> quite interested in art / express and BOOST MY creativity AND IMAGINATION / drawing and painting</div>
+                </div>
+                <div class="sample-answer">"Art is definitely my cup of tea because it allows me to <span class="vocab-popup" data-tooltip="Thúc đẩy sự sáng tạo và trí tưởng tượng">boost my creativity and imagination</span> through drawing."</div>
+            </div>
+
+            <div class="qa-card">
+                <div class="question-box">16. Art: Do you like modern art or traditional art?</div>
+                <div class="hint-container">
+                    <div class="option-title">Traditional</div>
+                    <div class="hint-line"><span class="hint-arrow">➔</span> prefer traditional art / reflects culture and history / learn about the past</div>
+                    <div class="option-title">Modern</div>
+                    <div class="hint-line"><span class="hint-arrow">➔</span> prefer modern art / creative and unique / different interpretations</div>
+                </div>
+                <div class="sample-answer">"I lean towards traditional art as it beautifully <span class="vocab-popup" data-tooltip="Phản ánh văn hóa và lịch sử">reflects culture and history</span>, helping me learn more about the past."</div>
+            </div>
+
+            <div class="qa-card">
+                <div class="question-box">17. Art: Do you like visiting art galleries?</div>
+                <div class="hint-container">
+                    <div class="hint-line"><span class="hint-arrow">➔</span> enjoy visiting art galleries / appreciate artworks / learn about artists</div>
+                    <div class="hint-line"><span class="hint-arrow">➔</span> Note: UNDER SNOW WITH/ UP TO MY EARS IN STUDYING AT SCHOOLS</div>
+                </div>
+                <div class="sample-answer">"Whenever I'm <span class="vocab-popup" data-tooltip="Ngập đầu trong việc học hành">up to my ears in studying at school</span>, I like visiting art galleries to appreciate unique artworks and clear my mind."</div>
+            </div>
+
+            <div class="qa-card">
+                <div class="question-box">18. Singing: Do you like singing? Why?</div>
+                <div class="hint-container">
+                    <div class="hint-line"><span class="hint-arrow">➔</span> enjoy singing, ESPECIALLY... / helps me relax / sing in my free time</div>
+                </div>
+                <div class="sample-answer">"I love singing, <span class="vocab-popup" data-tooltip="Đặc biệt là khi...">especially when</span> I am alone in the shower. It is a fantastic way to release stress."</div>
+            </div>
+
+            <div class="qa-card">
+                <div class="question-box">19. Singing: Do you like listening to others singing?</div>
+                <div class="hint-container">
+                    <div class="hint-line"><span class="hint-arrow">➔</span> enjoy listening to singers / entertaining and relaxing / especially talented performers</div>
+                </div>
+                <div class="sample-answer">"Yes, I find it highly <span class="vocab-popup" data-tooltip="Giải trí và thư giãn">entertaining and relaxing</span> to listen to other people sing, especially talented street performers."</div>
+            </div>
+
+            <div class="qa-card">
+                <div class="question-box">20. Evening time: Do you like the morning or evening?</div>
+                <div class="hint-container">
+                    <div class="option-title">Evening (NIGHT OWL)</div>
+                    <div class="hint-line"><span class="hint-arrow">➔</span> prefer the evening / NIGHT OWL / more free time / relax after studying</div>
+                    <div class="option-title">Morning</div>
+                    <div class="hint-line"><span class="hint-arrow">➔</span> prefer the morning / feel more energetic / get things done early</div>
+                </div>
+                <div class="sample-answer">"I am a total <span class="vocab-popup" data-tooltip="Cú đêm (Người hay thức muộn)">night owl</span>, so I definitely prefer the evening when I have more free time to unwind."</div>
+            </div>
+
+            <div class="qa-card">
+                <div class="question-box">21. Sports programs: Do you like to watch live sports games?</div>
+                <div class="hint-container">
+                    <div class="hint-line"><span class="hint-arrow">➔</span> enjoy watching live games / exciting atmosphere / support my favorite team</div>
+                </div>
+                <div class="sample-answer">"I'm really into watching live sports because of the <span class="vocab-popup" data-tooltip="Bầu không khí sôi động">exciting atmosphere</span> in the stadium while supporting my favorite football club."</div>
+            </div>
+
+            <div class="qa-card">
+                <div class="question-box">22. Sports programs: Do you like watching sports programs on TV?</div>
+                <div class="hint-container">
+                    <div class="hint-line"><span class="hint-arrow">➔</span> watch sports programs occasionally / stay updated with competitions / football and basketball matches</div>
+                </div>
+                <div class="sample-answer">"Yes, I watch them <span class="vocab-popup" data-tooltip="Thỉnh thoảng, không thường xuyên">occasionally</span> on TV just to stay updated with international football competitions."</div>
+            </div>
+
+            <div class="qa-card">
+                <div class="question-box">23. Science: Do you like science?</div>
+                <div class="hint-container">
+                    <div class="hint-line"><span class="hint-arrow">➔</span> interested in science / understand how things work / especially biology</div>
+                </div>
+                <div class="sample-answer">"To be honest, I'm quite keen on science because it helps me <span class="vocab-popup" data-tooltip="Hiểu cách mọi thứ vận hành">understand how things work</span> around us, especially biology."</div>
+            </div>
+
+            <div class="qa-card">
+                <div class="question-box">24. Jokes & Comedies: Do you like to watch comedies?</div>
+                <div class="hint-container">
+                    <div class="hint-line"><span class="hint-arrow">➔</span> enjoy comedy shows / make me laugh / relieve stress after studying</div>
+                </div>
+                <div class="sample-answer">"Comedy shows are my absolute favorite since they always make me laugh and effectively <span class="vocab-popup" data-tooltip="Giải tỏa căng thẳng sau giờ học">relieve stress after studying</span>."</div>
+            </div>
+
+            <div class="qa-card">
+                <div class="question-box">25. Jokes & Comedies: Do your friends like to tell jokes?</div>
+                <div class="hint-container">
+                    <div class="hint-line"><span class="hint-arrow">➔</span> my friends enjoy telling jokes / make conversations fun / create a relaxed atmosphere</div>
+                </div>
+                <div class="sample-answer">"Yes, my buddies love to tell jokes, which always makes our conversations fun and <span class="vocab-popup" data-tooltip="Tạo bầu không khí thư giãn">creates a relaxed atmosphere</span>."</div>
+            </div>
+
+            <div class="qa-card">
+                <div class="question-box">26. History: Did you like history when you were young?</div>
+                <div class="hint-container">
+                    <div class="option-title">Hướng NO</div>
+                    <div class="hint-line"><span class="hint-arrow">➔</span> didn't enjoy history much / too many dates to remember / historical events / found it difficult</div>
+                    <div class="option-title">Hướng YES</div>
+                    <div class="hint-line"><span class="hint-arrow">➔</span> enjoyed history lessons / interesting stories / famous historical figures</div>
+                </div>
+                <div class="sample-answer">"Not really, I didn't enjoy it much back then because there were <span class="vocab-popup" data-tooltip="Quá nhiều ngày tháng phải nhớ">too many dates to remember</span>."</div>
+            </div>
+
+            <div class="qa-card">
+                <div class="question-box">27. History: Do you like history?</div>
+                <div class="hint-container">
+                    <div class="hint-line"><span class="hint-arrow">➔</span> enjoy history now / understand the past better / learn about important events</div>
+                </div>
+                <div class="sample-answer">"Surprisingly, I enjoy history now because it allows me to <span class="vocab-popup" data-tooltip="Hiểu rõ hơn về quá khứ">understand the past better</span> and appreciate our ancestors."</div>
+            </div>
+
+            <div class="qa-card">
+                <div class="question-box">28. Morning routines: Do you like to get up early in the morning?</div>
+                <div class="hint-container">
+                    <div class="hint-line"><span class="hint-arrow">➔</span> get up early regularly / have more time / prepare for school</div>
+                </div>
+                <div class="sample-answer">"Yes, I try to wake up early <span class="vocab-popup" data-tooltip="Một cách thường xuyên">regularly</span> so that I have plenty of time to prepare for school without rushing."</div>
+            </div>
+
+            <div class="qa-card">
+                <div class="question-box">29. Views: Do you like taking pictures of different views?</div>
+                <div class="hint-container">
+                    <div class="hint-line"><span class="hint-arrow">➔</span> enjoy taking photos of views / keep good memories / sunsets and cityscapes</div>
+                </div>
+                <div class="sample-answer">"I am really into snapping photos of scenic views to <span class="vocab-popup" data-tooltip="Lưu giữ những kỷ niệm đẹp">keep good memories</span>, especially beautiful sunsets."</div>
+            </div>
+
+            <div class="qa-card">
+                <div class="question-box">30. Childhood activities: Are there any differences between the activities you liked when you were a child and those you like now?</div>
+                <div class="hint-container">
+                    <div class="hint-line"><span class="hint-arrow">➔</span> activities have changed a lot / played outdoor games as a child / now spend more time studying</div>
+                </div>
+                <div class="sample-answer">"Yes, my preferences <span class="vocab-popup" data-tooltip="Đã thay đổi rất nhiều">have changed a lot</span>. As a child, I played outdoor games all day, but now I spend most of my time studying."</div>
+            </div>
+
+            <div class="qa-card">
+                <div class="question-box">31. Building: Is there a building that you would like to visit?</div>
+                <div class="hint-container">
+                    <div class="hint-line"><span class="hint-arrow">➔</span> would like to visit a famous landmark / impressive architecture / take photos and explore it</div>
+                </div>
+                <div class="sample-answer">"I've always wanted to visit Landmark 81 because of its <span class="vocab-popup" data-tooltip="Kiến trúc đầy ấn tượng">impressive architecture</span> and spectacular view."</div>
+            </div>
+
+            <div class="qa-card">
+                <div class="question-box">32. Scenery: Do you like to take scenery pictures?</div>
+                <div class="hint-container">
+                    <div class="hint-line"><span class="hint-arrow">➔</span> enjoy scenery photography / capture beautiful moments / mountains and beaches</div>
+                </div>
+                <div class="sample-answer">"Yes, landscape photography is a hobby of mine. I love to <span class="vocab-popup" data-tooltip="Bắt trọn khoảnh khắc đẹp">capture beautiful moments</span> of mountains and beaches when traveling."</div>
+            </div>
+
+            <div class="qa-card">
+                <div class="question-box">33. Reading: Do you like reading?</div>
+                <div class="hint-container">
+                    <div class="hint-line"><span class="hint-arrow">➔</span> enjoy reading books / gain knowledge/ broaden my horizon / genre: novels and self-help books</div>
+                </div>
+                <div class="sample-answer">"Reading books is definitely my passion because it helps me <span class="vocab-popup" data-tooltip="Mở rộng tầm mắt/kiến thức">broaden my horizon</span>, especially self-help books."</div>
+            </div>
+
+            <div class="qa-card">
+                <div class="question-box">34. Sports team: Do you like watching team games? Why?</div>
+                <div class="hint-container">
+                    <div class="hint-line"><span class="hint-arrow">➔</span> enjoy team sports / teamwork makes games exciting / football and basketball</div>
+                </div>
+                <div class="sample-answer">"Yes, team sports are fascinating because <span class="vocab-popup" data-tooltip="Tinh thần đồng đội làm trận đấu kịch tính">teamwork makes games incredibly exciting</span> and unpredictable."</div>
+            </div>
+
+            <div class="qa-card">
+                <div class="question-box">35. Walking: Why do people like to walk in parks?</div>
+                <div class="hint-container">
+                    <div class="hint-line"><span class="hint-arrow">➔</span> enjoy walking in parks / fresh air and greenery / reduce stress and stay healthy</div>
+                </div>
+                <div class="sample-answer">"I believe people love walking in parks to enjoy the <span class="vocab-popup" data-tooltip="Không khí trong lành và cây xanh">fresh air and greenery</span>, which is a great way to stay healthy."</div>
+            </div>
+
+            <div class="qa-card">
+                <div class="question-box">36. Food: What kind of food did you like when you were young?</div>
+                <div class="hint-container">
+                    <div class="option-title">Fast Food</div>
+                    <div class="hint-line"><span class="hint-arrow">➔</span> loved fast food / tasty and convenient / fried chicken and burgers</div>
+                    <div class="option-title">Homemade Food</div>
+                    <div class="hint-line"><span class="hint-arrow">➔</span> enjoyed homemade food / cooked by my parents / healthy and nutritious</div>
+                </div>
+                <div class="sample-answer">"When I was a kid, I was obsessed with fast food like fried chicken because it was so <span class="vocab-popup" data-tooltip="Ngon miệng và tiện lợi">tasty and convenient</span>."</div>
+            </div>
+
+            <div class="qa-card">
+                <div class="question-box">37. Crowded place: Do you like crowded places?</div>
+                <div class="hint-container">
+                    <div class="option-title">INTROVERT</div>
+                    <div class="hint-line"><span class="hint-arrow">➔</span> I'M AN INTROVERT SO I don't really like crowded places / noisy and stressful / prefer quiet cafés TO CHILL OUT/ RELAX MY MIND</div>
+                    <div class="option-title">EXTROVERT</div>
+                    <div class="hint-line"><span class="hint-arrow">➔</span> enjoy crowded places / lively atmosphere / shopping malls and festivals</div>
+                </div>
+                <div class="sample-answer">"To be honest, <span class="vocab-popup" data-tooltip="Tôi là một người hướng nội">I’m an introvert so I don’t really like crowded places</span>. I'd rather go to a quiet café <span class="vocab-popup" data-tooltip="Để thư giãn tâm trí">to relax my mind</span>."</div>
+            </div>
+
+            <div class="qa-card">
+                <div class="question-box">38. Crowded place: Do most people like crowded places?</div>
+                <div class="hint-container">
+                    <div class="hint-line"><span class="hint-arrow">➔</span> many people enjoy crowded places / they OFFER lots of activities / shopping centers and FANSTATIC events</div>
+                </div>
+                <div class="sample-answer">"I think many people do, because crowded places <span class="vocab-popup" data-tooltip="Mang lại nhiều hoạt động thú vị">offer lots of energetic activities</span>, especially during fantastic music events."</div>
+            </div>
+
+            <div class="qa-card">
+                <div class="question-box">39. The city you live in: Do you like this city? Why?</div>
+                <div class="hint-container">
+                    <div class="hint-line"><span class="hint-arrow">➔</span> like living in this city / convenient and modern / plenty of facilities SUCH AS AMUSEMENT PARKS AND SHOPPING MALLS</div>
+                </div>
+                <div class="sample-answer">"Yes, I love living here because it's highly convenient. There are <span class="vocab-popup" data-tooltip="Nhiều cơ sở vật chất giải trí">plenty of modern facilities</span> such as amusement parks and malls."</div>
+            </div>
+
+            <div class="qa-card">
+                <div class="question-box">40. Morning time: Do you like getting up early in the morning?</div>
+                <div class="hint-container">
+                    <div class="hint-line"><span class="hint-arrow">➔</span> enjoy getting up early / MORNING PERSON / feel more productive/ ACTIVE + ENERGETIC / start/ KICK OFF the day positively</div>
+                </div>
+                <div class="sample-answer">"I'm definitely a <span class="vocab-popup" data-tooltip="Người thích dậy sớm">morning person</span>. Waking up early makes me feel energetic and helps me <span class="vocab-popup" data-tooltip="Khởi động ngày mới đầy tích cực">kick off the day positively</span>."</div>
+            </div>
+
+            <div class="qa-card">
+                <div class="question-box">41. Work or studies: Do you like your job/studies?</div>
+                <div class="hint-container">
+                    <div class="option-title">JOB</div>
+                    <div class="hint-line"><span class="hint-arrow">➔</span> enjoy my job / gain valuable experience / work with different people</div>
+                    <div class="option-title">STUDY</div>
+                    <div class="hint-line"><span class="hint-arrow">➔</span> enjoy my studies / learn useful knowledge / prepare for my future career</div>
+                </div>
+                <div class="sample-answer">"I genuinely enjoy my studies because they allow me to <span class="vocab-popup" data-tooltip="Tích lũy kiến thức hữu ích">learn useful knowledge</span> and prepare thoroughly for my future career."</div>
+            </div>
+
+            <div class="qa-card">
+                <div class="question-box">42. The area you live in: Do you like the area that you live in?</div>
+                <div class="hint-container">
+                    <div class="hint-line"><span class="hint-arrow">➔</span> happy with my neighborhood / safe and SUPER convenient / close to schools and shops</div>
+                </div>
+                <div class="sample-answer">"Yes, I am totally satisfied with my neighborhood. It's safe and <span class="vocab-popup" data-tooltip="Cực kỳ tiện lợi">super convenient</span> since it's close to local markets and my school."</div>
+            </div>
+        </div>
+
+
+        <div id="prefer" class="tab-content prefer-theme">
+            <div class="structure-box">
+                <h3>💡 Cấu Trúc Trả Lời dạng A/B</h3>
+                <div class="structure-flow">
+                    <span class="flow-step">Prefer A (Chọn lựa)</span> ➜ 
+                    <span class="flow-step">Reason (Lý do)</span> ➜ 
+                    <span class="flow-step">Example (Ví dụ)</span>
+                </div>
+            </div>
+
+            <div class="qa-card">
+                <div class="question-box">1. Do you prefer online shopping or in-store shopping?</div>
+                <div class="hint-container">
+                    <div class="hint-line"><span class="hint-arrow">➔</span> prefer online shopping / convenient and time-saving / shop anytime without leaving home</div>
+                </div>
+                <div class="sample-answer">"I prefer online shopping because it's more <span class="vocab-popup" data-tooltip="Tiện lợi và tiết kiệm thời gian">convenient and time-saving</span>. For example, I can buy things anytime without leaving home."</div>
+            </div>
+
+            <div class="qa-card">
+                <div class="question-box">2. Cars: Do you prefer to be a driver or a passenger?</div>
+                <div class="hint-container">
+                    <div class="option-title">Driver</div>
+                    <div class="hint-line"><span class="hint-arrow">➔</span> prefer being the driver / have more control over the journey / decide where and when to go</div>
+                    <div class="option-title">Passenger</div>
+                    <div class="hint-line"><span class="hint-arrow">➔</span> prefer being a passenger / more relaxing and stress-free / listen to music or enjoy scenery</div>
+                </div>
+                <div class="sample-answer">"I'd rather be a passenger because it's much more <span class="vocab-popup" data-tooltip="Thư giãn và không bị áp lực/áp lực">relaxing and stress-free</span>. I can just listen to music and enjoy the view."</div>
+            </div>
+
+            <div class="qa-card">
+                <div class="question-box">3. Music: Do you prefer sad or happy music?</div>
+                <div class="hint-container">
+                    <div class="option-title">Happy music</div>
+                    <div class="hint-line"><span class="hint-arrow">➔</span> prefer happy music / improve my mood / listen to it while studying or exercising</div>
+                    <div class="option-title">Sad music</div>
+                    <div class="hint-line"><span class="hint-arrow">➔</span> prefer sad music / emotional and meaningful / help me relax when alone</div>
+                </div>
+                <div class="sample-answer">"I usually stream happy music because it instantly <span class="vocab-popup" data-tooltip="Cải thiện tâm trạng của tôi">improves my mood</span> whenever I feel down."</div>
+            </div>
+
+            <div class="qa-card">
+                <div class="question-box">4. Clothing: Do you prefer to wear comfortable and casual clothes or smart clothes?</div>
+                <div class="hint-container">
+                    <div class="option-title">Casual</div>
+                    <div class="hint-line"><span class="hint-arrow">➔</span> prefer casual clothes / comfortable and practical / suitable for daily activities</div>
+                    <div class="option-title">Smart</div>
+                    <div class="hint-line"><span class="hint-arrow">➔</span> prefer smart clothes / look more professional / wear them on special occasions</div>
+                </div>
+                <div class="sample-answer">"I definitely lean towards casual clothes because they are practical and <span class="vocab-popup" data-tooltip="Phù hợp cho các hoạt động hằng ngày">suitable for daily activities</span>."</div>
+            </div>
+
+            <div class="qa-card">
+                <div class="question-box">5. Old buildings: Do you prefer living in an old building or a modern house?</div>
+                <div class="hint-container">
+                    <div class="option-title">Modern</div>
+                    <div class="hint-line"><span class="hint-arrow">➔</span> prefer living in a modern house TO OLD BUILDING / BECAUSE IT OFFERS better facilities and design / WHICH IS more comfortable and convenient FOR MY FAMILY</div>
+                </div>
+                <div class="sample-answer">"Without a doubt, I prefer living in a modern house to an old building <span class="vocab-popup" data-tooltip="Vì nó đem lại cơ sở vật chất tốt hơn">because it offers better facilities</span>, <span class="vocab-popup" data-tooltip="Thứ mà tiện lợi hơn cho gia đình tôi">which is far more convenient</span> for my family."</div>
+            </div>
+
+            <div class="qa-card">
+                <div class="question-box">6. Sports programs: Do you prefer to watch sports games alone or with a group of friends?</div>
+                <div class="hint-container">
+                    <div class="option-title">With friends</div>
+                    <div class="hint-line"><span class="hint-arrow">➔</span> prefer watching with friends / more exciting atmosphere / share opinions during game</div>
+                </div>
+                <div class="sample-answer">"Watching sports with my buddies is way better because it creates a much <span class="vocab-popup" data-tooltip="Bầu không khí sôi động kịch tính hơn">more exciting atmosphere</span>."</div>
+            </div>
+
+            <div class="qa-card">
+                <div class="question-box">7. Views: Do you prefer views in urban areas or rural areas?</div>
+                <div class="hint-container">
+                    <div class="option-title">Rural views</div>
+                    <div class="hint-line"><span class="hint-arrow">➔</span> prefer rural views / peaceful and relaxing / lots of greenery and fresh air</div>
+                </div>
+                <div class="sample-answer">"I prefer rural views because they are incredibly <span class="vocab-popup" data-tooltip="Yên bình và thư thái">peaceful and relaxing</span>, away from the hustle and bustle of the city."</div>
+            </div>
+
+            <div class="qa-card">
+                <div class="question-box">8. Views: Do you prefer views in your own country or in other countries?</div>
+                <div class="hint-container">
+                    <div class="hint-line"><span class="hint-arrow">➔</span> explore new places / experience different landscapes</div>
+                </div>
+                <div class="sample-answer">"I prefer views in other countries because it gives me a thrilling chance to <span class="vocab-popup" data-tooltip="Khám phá những vùng đất mới">explore new places</span> and witness unique landscapes."</div>
+            </div>
+
+            <div class="qa-card">
+                <div class="question-box">9. Childhood activities: Did you prefer to do activities alone or with a group of people when you were a child?</div>
+                <div class="hint-container">
+                    <div class="hint-line"><span class="hint-arrow">➔</span> preferred group activities / more fun and interactive / USED TO play games/ HIDE AND SEEKS with friends</div>
+                </div>
+                <div class="sample-answer">"When I was a kid, I preferred group activities. My friends and I <span class="vocab-popup" data-tooltip="Đã từng chơi trò trốn tìm cùng nhau">used to play hide and seek</span> every afternoon."</div>
+            </div>
+
+            <div class="qa-card">
+                <div class="question-box">10. Scenery: Do you prefer the mountains or the sea?</div>
+                <div class="hint-container">
+                    <div class="option-title">The Sea</div>
+                    <div class="hint-line"><span class="hint-arrow">➔</span> prefer the sea / relaxing atmosphere / swim and enjoy seafood</div>
+                </div>
+                <div class="sample-answer">"I'm a beach lover, so I prefer the sea. The <span class="vocab-popup" data-tooltip="Bầu không khí thư giãn vô cùng">relaxing atmosphere</span> and eating fresh seafood always clear my mind."</div>
+            </div>
+
+            <div class="qa-card">
+                <div class="question-box">11. Reading: Do you prefer scanning or detailed reading?</div>
+                <div class="hint-container">
+                    <div class="hint-line"><span class="hint-arrow">➔</span> prefer detailed reading / understand content better / useful for studying</div>
+                </div>
+                <div class="sample-answer">"I usually prefer detailed reading because it helps me <span class="vocab-popup" data-tooltip="Hiểu nội dung sâu sắc hơn">understand the content better</span>, which is essential for my academic path."</div>
+            </div>
+
+            <div class="qa-card">
+                <div class="question-box">12. Reading: Do you prefer to read on paper or on a screen?</div>
+                <div class="hint-container">
+                    <div class="hint-line"><span class="hint-arrow">➔</span> prefer reading on paper / easier to concentrate ON / less eye strain</div>
+                </div>
+                <div class="sample-answer">"I prefer reading physical books on paper because it's much <span class="vocab-popup" data-tooltip="Dễ tập trung vào hơn">easier to concentrate on</span> the text while causing less eye strain."</div>
+            </div>
+
+            <div class="qa-card">
+                <div class="question-box">13. Typing: Do you prefer typing or handwriting?</div>
+                <div class="hint-container">
+                    <div class="hint-line"><span class="hint-arrow">➔</span> prefer typing / faster and more efficient / easy to edit mistakes</div>
+                </div>
+                <div class="sample-answer">"Typing is definitely my preference since it is <span class="vocab-popup" data-tooltip="Nhanh hơn và hiệu quả hơn nhiều">faster and more efficient</span>, allowing me to fix grammar mistakes instantly."</div>
+            </div>
+        </div>
+
+
+        <div id="often" class="tab-content often-theme">
+            <div class="structure-box">
+                <h3>💡 Cấu Trúc Trả Lời Tần Suất</h3>
+                <div class="structure-flow">
+                    <span class="flow-step">Frequency (Bao lâu 1 lần)</span> ➜ 
+                    <span class="flow-step">Reason / Purpose (Lý do)</span> ➜ 
+                    <span class="flow-step">Specific situation (Ví dụ cụ thể)</span>
+                </div>
+            </div>
+
+            <div class="qa-card">
+                <div class="question-box">1. How often do you watch films?</div>
+                <div class="hint-container">
+                    <div class="hint-line"><span class="hint-arrow">➔</span> watch films two or three times a week / relax after studying / action movies and comedies</div>
+                </div>
+                <div class="sample-answer">"I watch films <span class="vocab-popup" data-tooltip="2 hoặc 3 lần một tuần">two or three times a week</span> because it's an ideal way to relax my mind after studying."</div>
+            </div>
+
+            <div class="qa-card">
+                <div class="question-box">2. Mirrors: How often do you look at yourself in the mirror?</div>
+                <div class="hint-container">
+                    <div class="hint-line"><span class="hint-arrow">➔</span> look several times a day / check my appearance / make sure hair and clothes look neat</div>
+                </div>
+                <div class="sample-answer">"I look in the mirror <span class="vocab-popup" data-tooltip="Vài lần một ngày">several times a day</span>, particularly before stepping out, to make sure I look neat."</div>
+            </div>
+
+            <div class="qa-card">
+                <div class="question-box">3. Shopping: How often do you go shopping?</div>
+                <div class="hint-container">
+                    <div class="hint-line"><span class="hint-arrow">➔</span> once or twice a week / buy things needed for daily life / clothes, snacks, school supplies</div>
+                </div>
+                <div class="sample-answer">"I only go shopping <span class="vocab-popup" data-tooltip="Một hoặc hai lần một tuần">once or twice a week</span> to pick up daily essentials like snacks and school supplies."</div>
+            </div>
+        </div>
+
+
+        <div id="important" class="tab-content important-theme">
+            <div class="structure-box">
+                <h3>💡 Tránh Lặp Từ "Important"</h3>
+                <div class="note-box">
+                    Sử dụng các từ đồng nghĩa: <strong>necessary, useful, essential, valuable, play a key role, make a big difference</strong>.
+                </div>
+            </div>
+
+            <div class="qa-card">
+                <div class="question-box">1. Cars: Do you think car colours are important?</div>
+                <div class="hint-container">
+                    <div class="hint-line"><span class="hint-arrow">➔</span> car colours are quite important / reflect people's personality / SPEND TIME SELECTING</div>
+                </div>
+                <div class="sample-answer">"Yes, car colors are quite vital because they <span class="vocab-popup" data-tooltip="Phản ánh tính cách con người">reflect people's personality</span>, which is why many spend time selecting them carefully."</div>
+            </div>
+
+            <div class="qa-card">
+                <div class="question-box">2. Watch: Do you think it is important to wear a watch? Why?</div>
+                <div class="hint-container">
+                    <div class="hint-line"><span class="hint-arrow">➔</span> wearing a watch is quite useful / manage time more effectively / check time during classes</div>
+                </div>
+                <div class="sample-answer">"I believe wearing a wristwatch is highly <span class="vocab-popup" data-tooltip="Hữu ích (thay cho important)">useful</span> to manage time more effectively during exams."</div>
+            </div>
+
+            <div class="qa-card">
+                <div class="question-box">3. Morning routines: Is breakfast important?</div>
+                <div class="hint-container">
+                    <div class="hint-line"><span class="hint-arrow">➔</span> breakfast is essential / provide energy / help me stay focused / STAY ALERT</div>
+                </div>
+                <div class="sample-answer">"Breakfast is absolutely <span class="vocab-popup" data-tooltip="Cốt lõi, thiết yếu">essential</span> for everyone because it provides enough nutrition to help us <span class="vocab-popup" data-tooltip="Giữ tinh thần tỉnh táo">stay alert</span> all day."</div>
+            </div>
+
+            <div class="qa-card">
+                <div class="question-box">4. Life stages: What do you think is the most important at the moment?</div>
+                <div class="hint-container">
+                    <div class="hint-line"><span class="hint-arrow">➔</span> education is top priority / STUDYING IS / prepare for future career</div>
+                </div>
+                <div class="sample-answer">"Currently, finishing my education is my <span class="vocab-popup" data-tooltip="Ưu tiên hàng đầu">top priority</span> as it lays the foundation for my future career path."</div>
+            </div>
+
+            <div class="qa-card">
+                <div class="question-box">5. Memory: How do you remember important things?</div>
+                <div class="hint-container">
+                    <div class="hint-line"><span class="hint-arrow">➔</span> Keep crucial tasks on my note apps as a reminder / avoid forgetting tasks</div>
+                </div>
+                <div class="sample-answer">"To avoid missing deadlines, I always <span class="vocab-popup" data-tooltip="Ghi chú những việc quan trọng vào ứng dụng nhắc nhở">keep crucial tasks on my note apps as a reminder</span>."</div>
+            </div>
+
+            <div class="qa-card">
+                <div class="question-box">6. Memory: Have you ever forgotten something important?</div>
+                <div class="hint-container">
+                    <div class="hint-line"><span class="hint-arrow">➔</span> YES / too busy and distracted / missed an appointment or deadline</div>
+                </div>
+                <div class="sample-answer">"Yes, occasionally. When I get too caught up in my study schedule, I have <span class="vocab-popup" data-tooltip="Bỏ lỡ một cuộc hẹn quan trọng">missed an important appointment</span> before."</div>
+            </div>
+        </div>
+
+
+        <div id="popular" class="tab-content popular-theme">
+            <div class="structure-box">
+                <h3>💡 Cấu Trúc Trả Lời Sự Phổ Biến</h3>
+                <div class="structure-flow">
+                    <span class="flow-step">Direct Answer</span> ➜ 
+                    <span class="flow-step">Why it is popular</span> ➜ 
+                    <span class="flow-step">Specific Example</span>
+                </div>
+            </div>
+
+            <div class="qa-card">
+                <div class="question-box">1. Websites: What kinds of websites are popular in your country?</div>
+                <div class="hint-container">
+                    <div class="hint-line"><span class="hint-arrow">➔</span> social media websites are very popular / help people communicate / Facebook, TikTok, YouTube</div>
+                </div>
+                <div class="sample-answer">"Social networking sites are <span class="vocab-popup" data-tooltip="Cực kỳ phổ biến rộng rãi">incredibly popular</span> in Vietnam because they help people communicate instantly."</div>
+            </div>
+
+            <div class="qa-card">
+                <div class="question-box">2. Jokes & Comedies: Are comedy shows popular in your country?</div>
+                <div class="hint-container">
+                    <div class="hint-line"><span class="hint-arrow">➔</span> quite popular in Vietnam / help relax and reduce stress / short comedy videos on TikTok</div>
+                </div>
+                <div class="sample-answer">"Yes, comedic shows are well-received here since they bring pure laughter and help <span class="vocab-popup" data-tooltip="Giảm bớt căng thẳng mệt mỏi">reduce mental stress</span>."</div>
+            </div>
+
+            <div class="qa-card">
+                <div class="question-box">3. Sports team: Are team sports popular in your culture?</div>
+                <div class="hint-container">
+                    <div class="hint-line"><span class="hint-arrow">➔</span> team sports are very popular / bring people together / football is the most common</div>
+                </div>
+                <div class="sample-answer">"Without a doubt, team games are a huge part of our culture. They successfully <span class="vocab-popup" data-tooltip="Kết nối mọi người lại với nhau">bring people together</span>, especially during national football matches."</div>
+            </div>
+
+            <div class="qa-card">
+                <div class="question-box">4. Pets and Animals: What is the most popular animal in Vietnam?</div>
+                <div class="hint-container">
+                    <div class="hint-line"><span class="hint-arrow">➔</span> dogs are the most popular / friendly and loyal companions / keep them as pets</div>
+                </div>
+                <div class="sample-answer">"I'd say dogs take the crown as they are considered <span class="vocab-popup" data-tooltip="Người bạn đồng hành trung thành và thân thiện">friendly and loyal companions</span> in almost every Vietnamese household."</div>
+            </div>
+        </div>
+
+
+        <div id="changed" class="tab-content changed-theme">
+            <div class="structure-box">
+                <h3>💡 Cấu Trúc Trả Lời Sự Thay Đổi</h3>
+                <div class="structure-flow">
+                    <span class="flow-step">Reason for the change (Lý do thay đổi)</span> ➜ 
+                    <span class="flow-step">Comparison (used to... now...)</span>
+                </div>
+            </div>
+
+            <div class="qa-card">
+                <div class="question-box">1. Food: Has your favourite food changed since you were a child?</div>
+                <div class="hint-container">
+                    <div class="hint-line"><span class="hint-arrow">➔</span> YES / my tastes have become more mature / used to love fast food but now prefer healthier meals / care more about nutrition</div>
+                </div>
+                <div class="sample-answer">"Yes, completely. As I grew up, my taste buds <span class="vocab-popup" data-tooltip="Khẩu vị trở nên trưởng thành chín chắn hơn">have become more mature</span>. I used to eat fast food daily, but now I prioritize nutrition."</div>
+            </div>
+        </div>
+
+    </div>
+
+    <script>
+        // Tab Switching Logic
+        const tabs = document.querySelectorAll('.tab-btn');
+        const contents = document.querySelectorAll('.tab-content');
+
+        tabs.forEach(tab => {
+            tab.addEventListener('click', () => {
+                tabs.forEach(t => t.classList.remove('active'));
+                tab.classList.add('active');
+
+                contents.forEach(c => c.classList.remove('active'));
+                const targetId = tab.getAttribute('data-tab');
+                document.getElementById(targetId).classList.add('active');
+            });
+        });
+    </script>
+</body>
+</html>
